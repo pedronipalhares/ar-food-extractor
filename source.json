@@ -1,0 +1,22 @@
+{
+  "name": "Argentina · Food",
+  "hosts": [
+    "www.magyp.gob.ar"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ar_food",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "AR_FOOD.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
